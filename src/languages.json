@@ -1,0 +1,827 @@
+{
+ "相机": [
+  "相機",
+  "Camera",
+  "カメラ"
+ ],
+ "环境": [
+  "環境",
+  "World",
+  "ワールド"
+ ],
+ "自动分组": [
+  "自動分組",
+  "Auto group",
+  "自動"
+ ],
+ "按集合": [
+  "按集合",
+  "Collection",
+  "コレクション"
+ ],
+ "按父级": [
+  "按父級",
+  "Root parent",
+  "最上位の親"
+ ],
+ "按零件": [
+  "按零件",
+  "Part",
+  "パーツ"
+ ],
+ "统一尺寸": [
+  "統一尺寸",
+  "Match sizes",
+  "サイズ統一"
+ ],
+ "间距": [
+  "間距",
+  "Spacing",
+  "間隔"
+ ],
+ "画幅": [
+  "畫幅",
+  "Format",
+  "比率"
+ ],
+ "背景": [
+  "背景",
+  "Background",
+  "背景"
+ ],
+ "透明": [
+  "透明",
+  "Transparent",
+  "透明"
+ ],
+ "纯白": [
+  "純白",
+  "White",
+  "白"
+ ],
+ "没有可展示的网格，请检查可见性和选择范围": [
+  "沒有可展示的網格，請檢查可見性和選擇範圍",
+  "No meshes found. Check visibility and selection",
+  "表示と選択範囲を確認してください"
+ ],
+ "镜头": [
+  "鏡頭",
+  "Lens",
+  "レンズ"
+ ],
+ "月展 · 相机": [
+  "月展 · 相機",
+  "MoonShowcase · Camera",
+  "月展 · カメラ"
+ ],
+ "月展 · 背景": [
+  "月展 · 背景",
+  "MoonShowcase · Backdrop",
+  "月展 · 背景"
+ ],
+ "月展 · 环境": [
+  "月展 · 環境",
+  "MoonShowcase · World",
+  "月展 · 環境"
+ ],
+ "主灯": [
+  "主燈",
+  "Key",
+  "キーライト"
+ ],
+ "补灯": [
+  "補燈",
+  "Fill",
+  "補助光"
+ ],
+ "预览光影": [
+  "預覽光影",
+  "Lighting preview",
+  "照明プレビュー"
+ ],
+ "用当前机位和灯光低采样预览，再点一次返回。预览可能有噪点，不改变导出质量": [
+  "用當前機位和燈光低採樣預覽，再點一次返回。預覽可能有噪點，不改變匯出質量",
+  "Toggle a low-sample camera preview. Noise does not affect export quality",
+  "低サンプルでプレビュー。再度押すと終了。出力品質には影響しません"
+ ],
+ "复制可见网格，自动排列到新场景，保留原场景": [
+  "復制可見網格，自動排列到新場景，保留原場景",
+  "Arrange visible mesh copies in a new scene. The source stays intact",
+  "元を保持し表示メッシュの複製を新しいシーンに配置"
+ ],
+ "请先切回物体模式": [
+  "請先切回物體模式",
+  "Switch to Object Mode first",
+  "オブジェクトモードに戻ってください"
+ ],
+ "回到原场景": [
+  "回到原場景",
+  "Back to source",
+  "元に戻る"
+ ],
+ "已返回 · 展示场景仍保留": [
+  "已返回 · 展示場景仍保留",
+  "Back at source · Layout kept",
+  "元のシーンに戻りました。配置は保持"
+ ],
+ "导出 PNG": [
+  "匯出 PNG",
+  "Export PNG",
+  "PNG出力"
+ ],
+ "展示场景已切换，请重新选择导出": [
+  "展示場景已切換，請重新選擇匯出",
+  "Scene changed. Start export again",
+  "シーンが変わりました。再度出力してください"
+ ],
+ "缺失贴图 ·": [
+  "缺失貼圖 ·",
+  "Missing texture ·",
+  "テクスチャ不足 ·"
+ ],
+ "渲染已取消，未完成导出": [
+  "算繪已取消，未完成匯出",
+  "Render canceled. No output",
+  "描画中止。出力なし"
+ ],
+ "已导出 ·": [
+  "已匯出 ·",
+  "Exported ·",
+  "出力済み ·"
+ ],
+ "预览": [
+  "預覽",
+  "Preview",
+  "プレビュー"
+ ],
+ "跟随软件语言": [
+  "跟隨軟體語言",
+  "Follow Blender language",
+  "Blender の言語に従う"
+ ],
+ "请在物体模式下操作，等待渲染结束": [
+  "請在物體模式下操作，等待算繪結束",
+  "Use Object Mode and wait for rendering",
+  "オブジェクトモードに戻り描画完了をお待ちください"
+ ],
+ "相机、背景板或灯光已共享或更改，请检查展示场景": [
+  "相機、背景板或燈光已共享或更改，請檢查展示場景",
+  "Camera, backdrop or lights shared or changed",
+  "カメラ、背景、ライトが共有または変更されました"
+ ],
+ "背景材质已改动，请检查展示场景": [
+  "背景材質已改動，請檢查展示場景",
+  "Backdrop material changed",
+  "背景の材質が変更されました"
+ ],
+ "存在尺寸为零的模型，无法排版": [
+  "存在尺寸為零的模型，無法排版",
+  "Cannot arrange zero-size models",
+  "サイズ0のモデルがあります"
+ ],
+ "展示物体已共享，已暂停重排": [
+  "展示物體已共享，已暫停重排",
+  "Shared objects. Layout paused",
+  "共有物あり。配置を停止"
+ ],
+ "展示物体已手动编辑，暂停重排": [
+  "展示物體已手動編輯，暫停重排",
+  "Manual changes. Layout paused",
+  "手動変更のため配置停止"
+ ],
+ "展示相机、背景或灯光重复，请检查展示场景": [
+  "展示相機、背景或燈光重複，請檢查展示場景",
+  "Duplicate camera, backdrop or lights",
+  "カメラ・背景・ライトの重複"
+ ],
+ "展示结构有变化，请从原场景重新排版": [
+  "展示結構有變化，請從原場景重新排版",
+  "Structure changed. Rebuild from source",
+  "構成変更。元シーンから再配置"
+ ],
+ "原展示启用了局部渲染，请关闭渲染边框后再出图": [
+  "原展示啟用了局部算繪，請關閉算繪邊框後再出圖",
+  "Disable Render Region before exporting",
+  "出力前にレンダー領域を解除してください"
+ ],
+ "背景板缺失或重复，请检查展示场景": [
+  "背景板缺失或重複，請檢查展示場景",
+  "Backdrop missing or duplicated",
+  "背景板の不足または重複"
+ ],
+ "透明背景与渲染设置不一致，请恢复月展背景": [
+  "透明背景與算繪設定不一致，請恢復月展背景",
+  "Transparency mismatch. Restore backdrop",
+  "透明設定不一致。背景を復元"
+ ],
+ "，请检查展示场景": [
+  "，請檢查展示場景",
+  ". Check layout scene",
+  "。配置シーンを確認"
+ ],
+ "背景板": [
+  "背景板",
+  "Backdrop",
+  "背景板"
+ ],
+ "环境底色": [
+  "環境底色",
+  "World color",
+  "環境色"
+ ],
+ "，与所选底色不同": [
+  "，與所選底色不同",
+  "differs from the selected background",
+  "と選択色が異なります"
+ ],
+ "背景板已关闭渲染，成品将使用": [
+  "背景板已關閉算繪，成品將使用",
+  "Backdrop disabled. Output uses",
+  "背景板無効。出力は"
+ ],
+ "已开启透明胶片，与所选底色设置不同": [
+  "已開啟透明底片，與所選底色設定不同",
+  "Film transparency is on. Check your background settings.",
+  "フィルムの透過が有効です。背景設定を確認してください。"
+ ],
+ "背景状态已变化，请重新确认导出": [
+  "背景狀態已變化，請重新確認匯出",
+  "Background changed. Confirm again",
+  "背景変更。再確認"
+ ],
+ "已关闭渲染": [
+  "已關閉算繪",
+  "Rendering disabled",
+  "レンダー無効"
+ ],
+ "集合或视图层不参与成图": [
+  "集合或視圖層不參與成圖",
+  "Excluded collection or view layer",
+  "コレクションかレイヤー除外"
+ ],
+ "原网格缺少可渲染面": [
+  "原網格缺少可算繪面",
+  "No renderable faces",
+  "描画面なし"
+ ],
+ "相机不可见或仅保留投影": [
+  "相機不可見或僅保留投影",
+  "Camera hidden or shadow only",
+  "カメラ非表示か影のみ"
+ ],
+ "展品编号异常": [
+  "展品編號異常",
+  "Invalid item ID",
+  "番号異常"
+ ],
+ "未编号": [
+  "未編號",
+  "No ID",
+  "番号なし"
+ ],
+ "展示清单信息异常，请检查成图内容": [
+  "展示清單資訊異常，請檢查成圖內容",
+  "Invalid list. Check image contents",
+  "一覧異常。画像を確認"
+ ],
+ "请选择普通 PNG 文件，不能替换目录或链接": [
+  "請選擇普通 PNG 檔案，不能替換目錄或連結",
+  "Choose a regular PNG file, not a folder or link",
+  "通常のPNGファイルを指定"
+ ],
+ "输出目录在渲染时已变化，请重新导出": [
+  "輸出目錄在算繪時已變化，請重新匯出",
+  "Output folder changed. Retry",
+  "出力先変更。再試行"
+ ],
+ "成品尺寸与原取景不符，未发布图片": [
+  "成品尺寸與原取景不符，未發布圖片",
+  "Size mismatch. Not saved",
+  "サイズ不一致。未保存"
+ ],
+ "PNG 缺少透明通道，未发布图片": [
+  "PNG 缺少透明通道，未發布圖片",
+  "PNG has no alpha. Not saved",
+  "PNGにアルファなし。未保存"
+ ],
+ "渲染期间出现同名文件，未覆盖，请另存": [
+  "算繪期間出現同名檔案，未覆蓋，請另存",
+  "File appeared. Choose another name",
+  "同名が作成されました。別名を指定"
+ ],
+ "同名文件在渲染时已变化，请另存图片": [
+  "同名檔案在算繪時已變化，請另存圖片",
+  "File changed. Choose another name",
+  "同名が変更されました。別名を指定"
+ ],
+ "独立物体": [
+  "獨立物體",
+  "Individual objects",
+  "個別"
+ ],
+ "PNG 数据不完整": [
+  "PNG 資料不完整",
+  "Incomplete PNG",
+  "PNG不足"
+ ],
+ "文件不是有效 PNG": [
+  "檔案不是有效 PNG",
+  "Invalid PNG",
+  "無効なPNG"
+ ],
+ "PNG 数据块无效": [
+  "PNG 資料塊無效",
+  "Invalid PNG chunk",
+  "PNGデータ異常"
+ ],
+ "PNG 文本块缺少关键字分隔符": [
+  "PNG 文本塊缺少關鍵字分隔符",
+  "Missing PNG keyword separator",
+  "PNG区切りなし"
+ ],
+ "PNG 数据校验失败": [
+  "PNG 資料校驗失敗",
+  "PNG checksum failed",
+  "PNG検証失敗"
+ ],
+ "PNG 文件结尾异常": [
+  "PNG 檔案結尾異常",
+  "Invalid PNG ending",
+  "PNG末尾異常"
+ ],
+ "只能处理普通 PNG 文件": [
+  "只能處理普通 PNG 檔案",
+  "Regular PNG files only",
+  "通常PNGのみ"
+ ],
+ "PNG 文件在处理期间发生了变化": [
+  "PNG 檔案在處理期間發生了變化",
+  "PNG changed during processing",
+  "処理中にPNG変更"
+ ],
+ "」仍被「": [
+  "」仍被「",
+  "” referenced by “",
+  "」は「"
+ ],
+ "」引用，已保留": [
+  "」引用，已保留",
+  "”. Kept",
+  "」から参照。保持"
+ ],
+ "请先等待渲染结束": [
+  "請先等待算繪結束",
+  "Wait for render to finish",
+  "描画完了までお待ちください"
+ ],
+ "没有可清理的本版展示": [
+  "沒有可清理的本版展示",
+  "No current layout to discard",
+  "破棄対象なし"
+ ],
+ "该场景有额外引用，已保留": [
+  "該場景有額外引用，已保留",
+  "Scene referenced elsewhere. Kept",
+  "他から参照あり。保持"
+ ],
+ "其他窗口正在使用这张展示图": [
+  "其他視窗正在使用這張展示圖",
+  "Layout open in another window",
+  "他のウィンドウで使用中"
+ ],
+ "有其他展示或拆件引用此场景": [
+  "有其他展示或拆件引用此場景",
+  "Another scene references this one",
+  "他シーンから参照あり"
+ ],
+ "展示内容已增删，已保留": [
+  "展示內容已增刪，已保留",
+  "Contents changed. Kept",
+  "内容変更。保持"
+ ],
+ "展示中有外部或共享物体，已保留": [
+  "展示中有外部或共享物體，已保留",
+  "External or shared objects. Kept",
+  "外部または共有物あり。保持"
+ ],
+ "集合已更改或共享，已保留": [
+  "集合已更改或共享，已保留",
+  "Collection changed or shared. Kept",
+  "コレクション変更か共有。保持"
+ ],
+ "月展 Lite": [
+  "月展 Lite",
+  "MoonShowcase Lite",
+  "月展 Lite"
+ ],
+ "展示图": [
+  "展示圖",
+  "Showcase",
+  "展示画像"
+ ],
+ "一键排版": [
+  "一鍵排版",
+  "Arrange",
+  "自動配置"
+ ],
+ "丢弃展示": [
+  "捨棄展示",
+  "Discard layout",
+  "配置を破棄"
+ ],
+ "丢弃展示？": [
+  "捨棄展示？",
+  "Discard layout?",
+  "配置を破棄しますか？"
+ ],
+ "仅删除当前展示场景，保留原场景和已导出的图片": [
+  "僅刪除目前展示場景，保留原場景和已匯出的圖片",
+  "Remove this layout and keep the source scene and exported images",
+  "この配置のみを削除し、元のシーンと出力画像を残します"
+ ],
+ "共 {} 件": [
+  "共 {} 件",
+  "Items: {}",
+  "{} 点"
+ ],
+ "冰蓝": [
+  "冰藍",
+  "Ice blue",
+  "アイスブルー"
+ ],
+ "分组": [
+  "分組",
+  "Grouping",
+  "グループ"
+ ],
+ "只排选中项": [
+  "只排選取項",
+  "Selection only",
+  "選択のみ"
+ ],
+ "在当前窗口渲染单张图片，请等待渲染结束": [
+  "在目前視窗算繪單張圖片，請等候算繪結束",
+  "Render one image in this window. Wait for the render to finish",
+  "このウィンドウで画像を1枚レンダリングします。完了までお待ちください"
+ ],
+ "在新场景排版，保留原模型。": [
+  "在新場景排版，保留原模型。",
+  "Arrange copies in a new scene. Originals stay in place.",
+  "新しいシーンで複製を並べ、元のモデルを残します。"
+ ],
+ "展品缺失或不可渲染，请检查展示": [
+  "展品缺失或無法算繪，請檢查展示",
+  "Check for missing or hidden items before exporting",
+  "表示されないアイテムを確認してください"
+ ],
+ "展示副本及手动调整将删除，原场景和图片保留。": [
+  "展示副本及手動調整將刪除，原場景和圖片保留。",
+  "Remove copies and edits. Keep the original scene and images.",
+  "複製と編集を削除します。元のシーンと画像は残ります。"
+ ],
+ "按整件等比缩放，仅影响副本": [
+  "整件等比縮放，只影響副本",
+  "Scale each group as a unit. Only copies are affected",
+  "グループ単位で複製のみを拡大縮小します"
+ ],
+ "文件已存在，请换个文件名": [
+  "檔案已存在，請更換檔名",
+  "File exists. Choose another name",
+  "同名ファイルがあります。別の名前を選んでください"
+ ],
+ "方图 1:1": [
+  "方圖 1:1",
+  "Square 1:1",
+  "正方形 1:1"
+ ],
+ "横图 3:2": [
+  "橫圖 3:2",
+  "Wide 3:2",
+  "横長 3:2"
+ ],
+ "最多 500 件，请只排选中项": [
+  "最多 500 件，請只排選取項",
+  "Up to 500 items. Use Selection only",
+  "上限は500点です。選択のみに切り替えてください"
+ ],
+ "未找到原场景": [
+  "找不到原場景",
+  "Source scene missing",
+  "元のシーンが見つかりません"
+ ],
+ "检测到手动移动，已暂停重排": [
+  "已手動移動，暫停重排",
+  "Manual move detected. Undo the move to rearrange",
+  "手動移動を元に戻すと再配置できます"
+ ],
+ "自动分组时选中一个零件即可带上整件": [
+  "自動分組時，選取一個零件即可帶上整件",
+  "With Auto group, selecting one part includes the whole item",
+  "自動グループ化では、パーツを1つ選ぶとアイテム全体が含まれます"
+ ],
+ "请先选中模型": [
+  "請先選取模型",
+  "Select a mesh first",
+  "先にメッシュを選択してください"
+ ],
+ "请关闭多视图或序列渲染": [
+  "請關閉多檢視或序列算繪",
+  "Disable multiview and sequencer rendering",
+  "マルチビューとシーケンサーをオフにしてください"
+ ],
+ "请回到原场景使用月展 Lite": [
+  "請回到原場景使用月展 Lite",
+  "Return to the source scene to use MoonShowcase Lite",
+  "月展 Lite は元のシーンでお使いください"
+ ],
+ "请检查展示相机": [
+  "請檢查展示相機",
+  "Check the layout camera",
+  "カメラを確認してください"
+ ],
+ "请选择 PNG 文件": [
+  "請選擇 PNG 檔案",
+  "Choose a PNG file",
+  "PNG ファイルを選択してください"
+ ],
+ "超出画框": [
+  "超出畫框",
+  "Outside frame",
+  "フレーム外"
+ ],
+ "逐个网格": [
+  "逐一網格",
+  "Per mesh",
+  "個別"
+ ],
+ "返回": [
+  "返回",
+  "Back",
+  "戻る"
+ ],
+ "丢弃": [
+  "捨棄",
+  "Discard",
+  "破棄"
+ ],
+ "仅选中": [
+  "僅選取",
+  "Selected",
+  "選択のみ"
+ ],
+ "等尺寸": [
+  "等尺寸",
+  "Match size",
+  "同サイズ"
+ ],
+ "上次导出 ·": [
+  "上次匯出 ·",
+  "Last export ·",
+  "前回の出力 ·"
+ ],
+ "整件不可见，请恢复缩放或移到背景板前": [
+  "整件不可見，請恢復縮放或移到背景板前",
+  "Item not visible. Restore its scale or move it in front of the backdrop",
+  "アイテムが見えません。拡大縮小を戻すか、背景板の手前に移動してください"
+ ],
+ "背景板已关闭渲染，成品将使用环境底色，与所选底色不同": [
+  "背景板已關閉算繪，輸出將使用環境底色，與所選底色不同",
+  "Backdrop disabled. The render will use the world color instead of the selected background.",
+  "背景板のレンダーが無効です。選択した背景色の代わりにワールドの色が使われます。"
+ ],
+ "背景板已关闭渲染，成品将使用透明，与所选底色不同": [
+  "背景板已關閉算繪，輸出將使用透明背景，與所選底色不同",
+  "Backdrop disabled. The render will be transparent instead of using the selected background.",
+  "背景板のレンダーが無効です。選択した背景色の代わりに透過背景になります。"
+ ],
+ "背景板集合或视图层不参与成图，请检查展示场景": [
+  "請檢查背景板，集合或檢視層未參與算繪",
+  "Check the backdrop. It is excluded by the collection or view layer.",
+  "背景板を確認してください。コレクションまたはビューレイヤーが無効です"
+ ],
+ "背景板原网格缺少可渲染面，请检查展示场景": [
+  "請檢查背景板，網格缺少可算繪面",
+  "Check the backdrop. It is missing renderable faces.",
+  "背景板を確認してください。レンダー可能な面がありません"
+ ],
+ "背景板相机不可见或仅保留投影，请检查展示场景": [
+  "請檢查背景板，相機不可見或僅保留陰影",
+  "Check the backdrop. It is hidden from the camera or set to shadow catcher.",
+  "背景板を確認してください。カメラに映らないか、シャドウキャッチャーになっています"
+ ],
+ "排版": [
+  "排版",
+  "Layout",
+  "レイアウト"
+ ],
+ "网格": [
+  "網格",
+  "Grid",
+  "グリッド"
+ ],
+ "律动": [
+  "律動",
+  "Wave",
+  "ウェーブ"
+ ],
+ "圆环": [
+  "圓環",
+  "Ring",
+  "リング"
+ ],
+ "行列": [
+  "行列",
+  "Grid size",
+  "行と列"
+ ],
+ "自动": [
+  "自動",
+  "Auto",
+  "自動"
+ ],
+ "按行": [
+  "按行",
+  "By rows",
+  "行を指定"
+ ],
+ "按列": [
+  "按列",
+  "By columns",
+  "列を指定"
+ ],
+ "数量": [
+  "數量",
+  "Count",
+  "数"
+ ],
+ "行数": [
+  "行數",
+  "Rows",
+  "行数"
+ ],
+ "列数": [
+  "列數",
+  "Columns",
+  "列数"
+ ],
+ "{} 行 · {} 列": [
+  "{} 行 · {} 列",
+  "{} × {}",
+  "{} 行 · {} 列"
+ ],
+ "实际使用 {}": [
+  "實際使用 {}",
+  "Using {}",
+  "実際の数 {}"
+ ],
+ "竖图 4:5": [
+  "直式 4:5",
+  "Tall 4:5",
+  "縦 4:5"
+ ],
+ "编号换位": [
+  "編號換位",
+  "Swap by number",
+  "番号で入れ替え"
+ ],
+ "交换位置": [
+  "交換位置",
+  "Swap positions",
+  "位置を交換"
+ ],
+ "点或填两个编号": [
+  "點或填兩個編號",
+  "Pick or enter two IDs",
+  "番号を2つ選択か入力"
+ ],
+ "点选编号": [
+  "點選編號",
+  "Pick a number",
+  "番号を選択"
+ ],
+ "交换两件商品的位置，保留大小和朝向": [
+  "交換兩件商品的位置，保留大小和方向",
+  "Swap two items without changing their size or orientation",
+  "大きさと向きを保ったまま位置を交換"
+ ],
+ "已交换 {} 和 {}": [
+  "已交換 {} 和 {}",
+  "Swapped {} and {}",
+  "{} と {} を交換しました"
+ ],
+ "请选两个不同的有效编号": [
+  "請選兩個不同的有效編號",
+  "Choose two different item numbers",
+  "異なる有効な番号を選んでください"
+ ],
+ "旧展示换位前需要重排": [
+  "舊展示換位前需要重排",
+  "Rearrange this older layout to enable swaps",
+  "旧レイアウトでの交換には再配置が必要です"
+ ],
+ "按新版排版": [
+  "按新版排版",
+  "Rearrange for swaps",
+  "新しい方式で再配置"
+ ],
+ "重新生成换位所需的间距，可能改变排版": [
+  "重新產生換位所需的間距，可能改變排版",
+  "Make space for swapping. The layout may change",
+  "交換のための余白を確保し、配置を更新します"
+ ],
+ "已选 {}，再点另一编号": [
+  "已選 {}，再點另一編號",
+  "Selected {}. Pick a second number",
+  "{} を選択中。別の番号をクリック"
+ ],
+ "依次点两个编号，或输入编号": [
+  "依次點兩個編號，或輸入編號",
+  "Click two numbers or enter them below",
+  "番号を2つクリックするか、下に入力"
+ ],
+ "仅排选中的网格": [
+  "只排列選取的網格",
+  "Arrange only the selected meshes",
+  "選択したメッシュだけを配置します"
+ ],
+ "按集合或父级将零件组合成整件": [
+  "依集合或父級將零件組合成整件",
+  "Keep parts together by collection or parent",
+  "コレクションまたは親ごとにパーツをまとめます"
+ ],
+ "将每个网格单独排版": [
+  "將每個網格單獨排列",
+  "Arrange each mesh separately",
+  "メッシュごとに配置します"
+ ],
+ "将商品排成整齐的行列": [
+  "將商品排成整齊的行列",
+  "Align items in rows and columns",
+  "アイテムを縦横に揃えます"
+ ],
+ "让商品沿波浪错落排列": [
+  "讓商品沿波浪錯落排列",
+  "Stagger items in a wave",
+  "波状にずらして配置します"
+ ],
+ "沿圆周排列，超过 16 件时分成多圈": [
+  "沿圓周排列，超過 16 件時分成多圈",
+  "Arrange items in a circle. Over 16 items use multiple rings",
+  "円形に配置します。17点以上は複数の輪に分けます"
+ ],
+ "返回原场景，保留展示": [
+  "返回原場景，保留展示",
+  "Return to the source scene and keep this layout",
+  "この配置を残して元のシーンに戻ります"
+ ],
+ "「{}」仍被「{}」引用，已保留": [
+  "「{}」仍被「{}」引用，已保留",
+  "Kept “{}” because “{}” still uses it",
+  "「{}」は「{}」から参照されているため保持しました"
+ ],
+ "未发布图片，请检查未恢复的输出设置": [
+  "未發布圖片，請檢查未還原的輸出設定",
+  "Image not saved. Check these unrestored output settings",
+  "保存できませんでした。復元されなかった出力設定を確認してください"
+ ],
+ "预览不可用": [
+  "預覽無法使用",
+  "Preview unavailable",
+  "プレビューできません"
+ ],
+ "{} 件示意": [
+  "{} 件示意",
+  "{} items",
+  "{} 点の配置"
+ ],
+ "1 件示意": [
+  "1 件示意",
+  "1 item",
+  "1 点の配置"
+ ],
+ "关闭后排入所有可见网格": [
+  "關閉後排列所有可見網格",
+  "Turn off to include all visible meshes",
+  "オフにすると表示中のすべてのメッシュを含めます"
+ ],
+ "关闭后保留商品间的相对大小": [
+  "關閉後保留商品間的相對大小",
+  "Turn off to keep the original size differences between items",
+  "オフにすると元のアイテム同士のサイズ比を保ちます"
+ ],
+ "预览横图": [
+  "預覽橫圖",
+  "Preview a landscape layout (3:2)",
+  "横長の配置をプレビュー (3:2)"
+ ],
+ "预览方图": [
+  "預覽方圖",
+  "Preview a square layout (1:1)",
+  "正方形の配置をプレビュー (1:1)"
+ ],
+ "预览竖图": [
+  "預覽直圖",
+  "Preview a portrait layout (4:5)",
+  "縦長の配置をプレビュー (4:5)"
+ ]
+}
