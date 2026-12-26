@@ -1,11 +1,31 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Preflight and temporary single-image output settings."""
 from .limits import MAX_ITEMS
-from .locale15 import tr
+from .locale15 import tr,Display
 import bpy
 from contextlib import contextmanager
 from hashlib import sha256
 from typing import NamedTuple
+
+
+def format_check(scene):
+    # 画幅按钮记录用户的选择。相机插件可能在下一次依赖图更新才写回分辨率，
+    # 所以不能只查切换按钮的那一刻。
+    if not scene.get('msf_live'):
+        return '', ''
+    from .frame import SIZES
+    p=scene.moonshowcase_free
+    r=scene.render
+    w,h=SIZES[p.ratio]
+    x,y,scale=r.resolution_x,r.resolution_y,r.resolution_percentage
+    if x*h==y*w:
+        return '', ''
+    def pixels(a,b):
+        return f'{max(1,a*scale//100)} × {max(1,b*scale//100)}'
+    message=Display(tr('画幅不符，预期')+' '+pixels(w,h)+' · '+tr('实际输出')+' '+pixels(x,y))
+    # 仅认可这张展示和这组数值。文件选择器打开期间，第三方仍能修改尺寸。
+    key=f'{scene.session_uid}/{p.ratio}/{x}/{y}/{scale}'
+    return message,key
 
 
 def frame_warning(scene):

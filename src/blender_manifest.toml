@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "moonshowcase_free"
-version = "0.10.0-beta.7"
+version = "0.10.0-beta.8"
 name = "MoonShowcase Lite"
 tagline = "Arrange products in grids, waves or rings and export a PNG"
 maintainer = "Moonlit Labs"

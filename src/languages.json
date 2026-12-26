@@ -823,5 +823,55 @@
   "預覽直圖",
   "Preview a portrait layout (4:5)",
   "縦長の配置をプレビュー (4:5)"
+ ],
+ "仍然导出": [
+  "仍然匯出",
+  "Export anyway",
+  "そのまま出力"
+ ],
+ "导出前请检查": [
+  "匯出前請檢查",
+  "Check before exporting",
+  "出力前に確認"
+ ],
+ "画幅不符，预期": [
+  "畫幅不符，預期",
+  "Aspect mismatch. Expected",
+  "比率が異なります。予定"
+ ],
+ "实际输出": [
+  "實際輸出",
+  "Actual output",
+  "実際の出力"
+ ],
+ "仅本次按实际尺寸导出": [
+  "僅本次按實際尺寸匯出",
+  "Use actual size for this export only",
+  "今回のみ実際のサイズで出力"
+ ],
+ "请核对画幅和实际输出尺寸后再导出": [
+  "請核對畫幅和實際輸出尺寸後再匯出",
+  "Check the framing and output size before exporting.",
+  "画面比率と出力サイズを確認してください"
+ ],
+ "要按月展画幅出图，请取消，关闭相机独立分辨率后重新切换画幅": [
+  "請取消，關閉相機獨立解析度後重新切換畫幅",
+  "To match the frame, cancel, disable camera overrides and reselect the format.",
+  "キャンセルし、カメラ別の解像度をオフにして比率を選び直してください"
+ ],
+ "包含渲染或相机不可见的网格": [
+  "包含算繪或相機不可見的網格",
+  "Include render- or camera-hidden meshes",
+  "レンダーやカメラに映らないメッシュを含む"
+ ],
+ "已排除渲染或相机不可见的网格": [
+  "已排除算繪或相機不可見的網格",
+  "Excluded render- or camera-hidden meshes",
+  "レンダーやカメラに映らないメッシュを除外"
+ ],
+ "没有可排的网格，请检查渲染可见性和选中范围": [
+  "沒有可排的網格，請檢查算繪可見性和選取範圍",
+  "No meshes to arrange. Check render visibility and selection.",
+  "配置するメッシュがありません。レンダーの表示と選択を確認してください"
  ]
 }

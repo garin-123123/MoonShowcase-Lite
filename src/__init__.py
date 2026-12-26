@@ -77,6 +77,7 @@ def update(p,c):
 
 class MSF_Settings(bpy.types.PropertyGroup):
     source:PointerProperty(type=bpy.types.Scene)
+    include_hidden_meshes:BoolProperty(name='包含渲染或相机不可见的网格',default=False)
     subset:BoolProperty(name='Selection only',default=False)
     grouping:translated_enum(name='分组',items=[('AUTO','自动分组',''),('PART','逐个网格','')])
     uniform:BoolProperty(name='Match sizes',default=True,update=update)
@@ -111,7 +112,9 @@ class MSF_OT_make(bpy.types.Operator):
         p=c.scene.moonshowcase_free
         p.notice=''
         try:
-            selected,_=groups.plan(c)
+            filtered=[]
+            selected,_=groups.plan(c,filtered=filtered)
+            if filtered and not selected:raise ValueError('没有可排的网格，请检查渲染可见性和选中范围')
             if p.subset and not selected:raise ValueError('请先选中模型')
             scene=studio.build(c,selected)
             remember(scene)
@@ -120,6 +123,7 @@ class MSF_OT_make(bpy.types.Operator):
             self.report({'WARNING'},tr(p.notice))
             return {'CANCELLED'}
         studio.enter_display(c,scene)
+        if filtered:self.report({'WARNING'},groups.filtered_message(filtered))
         return {'FINISHED'}
 
 
@@ -162,12 +166,43 @@ def preflight(s):
     return ''
 
 
+class MSF_OT_confirm_format(bpy.types.Operator):
+    bl_idname='moonshowcase_free.confirm_format'
+    bl_label='导出前请检查'
+    bl_options={'INTERNAL'}
+    accept_format:BoolProperty(name='仅本次按实际尺寸导出',default=False,options={'SKIP_SAVE'})
+
+    @classmethod
+    def poll(cls,c):return display(c)
+
+    def invoke(self,c,event):
+        self.message,self.approval=output.format_check(c.scene)
+        if not self.approval:return {'CANCELLED'}
+        self.accept_format=False
+        return c.window_manager.invoke_props_dialog(self,title=tr(self.bl_label),width=480,confirm_text=tr('仍然导出'))
+
+    def draw(self,c):
+        ui=Layout(self.layout)
+        ui.label(text=self.message,icon='ERROR')
+        lines(ui,c,'要按月展画幅出图，请取消，关闭相机独立分辨率后重新切换画幅','INFO',width=460)
+        ui.prop(self,'accept_format',text='仅本次按实际尺寸导出')
+
+    def execute(self,c):
+        approval=getattr(self,'approval','')
+        if not approval or not self.accept_format or approval!=output.format_check(c.scene)[1]:
+            self.report({'WARNING'},tr('请核对画幅和实际输出尺寸后再导出'))
+            return {'CANCELLED'}
+        result=bpy.ops.moonshowcase_free.export('INVOKE_DEFAULT',approved_format=approval)
+        return {'CANCELLED'} if 'CANCELLED' in result else {'FINISHED'}
+
+
 class MSF_OT_export(bpy.types.Operator,ExportHelper):
     bl_idname='moonshowcase_free.export'
     bl_label='导出 PNG'
     bl_description='在当前窗口渲染单张图片，请等待渲染结束'
     filename_ext='.png'
     filter_glob:StringProperty(default='*.png',options={'HIDDEN'})
+    approved_format:StringProperty(options={'SKIP_SAVE','HIDDEN'})
     origin:StringProperty(options={'SKIP_SAVE','HIDDEN'})
     @classmethod
     def poll(cls,c):return display(c)
@@ -178,6 +213,10 @@ class MSF_OT_export(bpy.types.Operator,ExportHelper):
     def invoke(self,c,event):
         warning=preflight(c.scene)
         if warning:return self.stop(c,warning)
+        if output.format_check(c.scene)[1]!=self.approved_format:
+            c.scene.moonshowcase_free.result=''
+            bpy.ops.moonshowcase_free.confirm_format('INVOKE_DEFAULT')
+            return {'CANCELLED'}
         self.origin=str(c.scene.session_uid)
         folder=Path(bpy.data.filepath).parent if bpy.data.filepath else Path.home()
         i=1
@@ -193,6 +232,10 @@ class MSF_OT_export(bpy.types.Operator,ExportHelper):
         try:
             warning=preflight(s)
             if warning:return self.stop(c,warning)
+            # 导出对话框可能开着很久。再核对一次，防止期间被相机插件改掉。
+            mismatch,key=output.format_check(s)
+            if key!=self.approved_format:
+                return self.stop(c,mismatch or tr('请核对画幅和实际输出尺寸后再导出'))
             if not self.filepath or not Path(self.filepath).name:
                 return self.stop(c,tr('请选择 PNG 文件'))
             dest=bpy.path.ensure_ext(bpy.path.abspath(self.filepath),'.png')
@@ -296,9 +339,18 @@ class Sidebar:
             width,height=max(1,rx*percent//100),max(1,ry*percent//100)
             if narrow:ui.label(text=f'{width}×{height}')
             else:ui.label(text=f'{width} × {height} px',icon='IMAGE_DATA')
+            mismatch,_=output.format_check(s)
+            if mismatch:
+                lines(ui,c,mismatch,'ERROR')
+                lines(ui,c,'请核对画幅和实际输出尺寸后再导出','INFO')
         else:
             lines(ui,c,'在新场景排版，保留原模型。','INFO')
             choice('grouping',[('AUTO','自动分组'),('PART','逐个网格')])
+            filtered=[] if p.include_hidden_meshes else sorted(ob.name for ob in c.visible_objects
+                         if ob.type=='MESH' and groups.excluded(ob))
+            if p.include_hidden_meshes or filtered:
+                ui.prop(p,'include_hidden_meshes',text='包含渲染或相机不可见的网格')
+                if filtered:lines(ui,c,groups.filtered_message(filtered),'INFO')
             preview.button(self.layout,'SUBSET','仅选中' if narrow else '只排选中项',p.subset)
         ui.separator(factor=.65)
         choice('style',[('GRID','网格'),('WAVE','律动'),('RING','圆环')])
@@ -366,7 +418,7 @@ class MSF_PT_panel_en(Sidebar,bpy.types.Panel):
 
 
 classes=(locale15.MSF_Preferences15,locale15.MSF_PT_language,MSF_Settings,
-         MSF_OT_make,studio.MSF_OT_preview,studio.MSF_OT_back,MSF_OT_discard,MSF_OT_export,
+         MSF_OT_make,studio.MSF_OT_preview,studio.MSF_OT_back,MSF_OT_discard,MSF_OT_confirm_format,MSF_OT_export,
          MSF_OT_swap,MSF_OT_upgrade_grid,badges.MSF_OT_pick,preview.MSF_OT_option,preview.MSF_OT_motion,MSF_PT_panel,MSF_PT_panel_en)
 
 @bpy.app.handlers.persistent

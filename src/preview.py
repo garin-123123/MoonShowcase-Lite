@@ -34,7 +34,7 @@ def proposed(p,key):
 def sketch(c,key):
     scene=c.scene
     p=scene.moonshowcase_free
-    opts=SimpleNamespace(**{k:getattr(p,k) for k in (*studio.FIELDS,'grouping','subset')})
+    opts=SimpleNamespace(**{k:getattr(p,k) for k in (*studio.FIELDS,'grouping','subset','include_hidden_meshes')})
     if key!='MAKE':
         field,value=proposed(p,key)
         setattr(opts,field,value)
