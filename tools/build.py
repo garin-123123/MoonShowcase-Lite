@@ -37,11 +37,24 @@ def build():
     target = folder / f"MoonShowcase-Lite-v{version}.zip"
     files = {name: (SRC / name).read_bytes() for name in FILES}
     files["LICENSE"] = (ROOT / "LICENSE").read_bytes()
+    # Match the ordering and Windows ZIP metadata of the published Beta 8 build.
+    beta8 = version == "0.10.0-beta.8"
+    order = sorted(files)
+    if beta8:
+        # The published Windows build expanded LF in these six edited files.
+        # Keep the repository's line endings so only the code changes in Git.
+        for name in ("__init__.py", "blender_manifest.toml", "groups.py",
+                     "languages.json", "output.py", "preview.py"):
+            files[name] = files[name].replace(b"\n", b"\r\n")
+        middle = sorted(set(files) - {"blender_manifest.toml", "__init__.py"}, key=str.casefold)
+        order = ["blender_manifest.toml", *middle, "__init__.py"]
+    stamp = (2026, 12, 25, 22, 45, 50) if beta8 else (1980, 1, 1, 0, 0, 0)
     with zipfile.ZipFile(target, "w") as z:
-        for name, data in sorted(files.items()):
-            info = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))
-            info.create_system = 3
-            info.external_attr = 0o100644 << 16
+        for name in order:
+            data = files[name]
+            info = zipfile.ZipInfo(name, stamp)
+            info.create_system = 0 if beta8 else 3
+            info.external_attr = (0o100666 if beta8 else 0o100644) << 16
             z.writestr(info, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
     with zipfile.ZipFile(target) as z:
         if z.testzip() or {n: z.read(n) for n in z.namelist()} != files:
