@@ -9,7 +9,7 @@ Use Python 3.9 or newer. Run `python tools/build.py` from the repository root. T
 To validate the ZIP with Blender on your PATH, run
 
 ```sh
-blender --command extension validate download/MoonShowcase-Lite-v0.10.0-beta.7.zip
+blender --command extension validate download/MoonShowcase-Lite-v0.10.0-beta.8.zip
 ```
 
 The manifest and Python entry point belong at the root of the ZIP. The historical ID `moonshowcase_free` lets Blender recognize existing Lite installations.
@@ -21,3 +21,5 @@ The manifest and Python entry point belong at the root of the ZIP. The historica
 3. Arrange, swap two items, change frame and export a transparent PNG. Confirm both opaque and transparent pixels are present.
 4. Return to the source scene. Check the original object transforms and parent relationships. Save a copy and reopen it.
 5. Check translated labels and hover help. Include the environment and any untested cases in your report.
+6. Disable rendering on a Boolean cutter and camera visibility on a mesh light card. Both should be excluded by default. Enable the inclusion switch and check the item count again.
+7. Override a wide frame with square dimensions. Check that export asks for confirmation, that a change in dimensions invalidates the approval and that proportional scaling proceeds without a warning.

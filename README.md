@@ -4,11 +4,11 @@
 
 **Make a preview image for a whole Blender asset pack.** Arrange copies in a separate scene, swap two items and export a PNG. Your original objects stay in place.
 
-**[Download the Blender ZIP · Beta 7](download/MoonShowcase-Lite-v0.10.0-beta.7.zip?raw=true)**  ·  [Watch the 2-minute demo](https://www.youtube.com/watch?v=EmLEuB2Qw_4)  ·  [Quick start](docs/quick-start.md)
+**[Download the Blender ZIP · Beta 8](download/MoonShowcase-Lite-v0.10.0-beta.8.zip?raw=true)** · [Free on itch.io](https://moonlitlabs.itch.io/moonshowcase-lite)  ·  [Watch the 2-minute demo](https://www.youtube.com/watch?v=EmLEuB2Qw_4)  ·  [Quick start](docs/quick-start.md)
 
 [![A burger in layers on the left and nine finished snacks on the right. Watch the MoonShowcase Lite demo on YouTube.](docs/images/demo.jpg)](https://www.youtube.com/watch?v=EmLEuB2Qw_4)
 
-A burger in our demo has ten meshes. For a menu, you want one burger. For a breakdown, you want all ten pieces. **Auto group** reads collections and parent links. **Per mesh** gives each visible mesh object its own place. The same file gives us nine snacks or forty parts.
+A burger in our demo has ten meshes. For a menu, you want one burger. For a breakdown, you want all ten pieces. **Auto group** reads collections and parent links. **Per mesh** gives each eligible mesh object its own place. The same file gives us nine snacks or forty parts.
 
 ## Try it on your own models
 
@@ -18,6 +18,17 @@ A burger in our demo has ten meshes. For a menu, you want one burger. For a brea
 4. Adjust **Spacing**, toggle **Match sizes** or use **Swap by number**. Check **Lighting preview**, then **Export PNG**.
 
 Use the named ZIP in [download](download/). GitHub’s **Code → Download ZIP** and **Source code** archives contain the whole project.
+
+## Beta 8 in practice
+
+**Six cameras, 145 meshes.** Give each camera its own collection. With **Auto group** you can move a camera to another slot and its lens, shutter and body stay together.
+
+![Six multi-part cameras arranged in Blender with MoonShowcase Lite.](docs/workflow.gif)
+
+- A Boolean cutter with rendering disabled used to fill the very hole it cut. Lite now leaves it out of the layout. Mesh light cards hidden from the camera stay out too. To bring either back, enable **Include render- or camera-hidden meshes** in the source scene and arrange again.
+- If another add-on changes a wide frame to a square one, Lite shows the expected and actual sizes. Cancel to restore your frame, or choose **Use actual size for this export only**.
+
+[See the before and after](releases/v0.10.0-beta.8.md)
 
 ## Three ways to frame a set
 
@@ -36,6 +47,6 @@ Choose an ice-blue, white or transparent background. **Back to source** keeps yo
 - The globe menu follows Blender or switches to English, Simplified Chinese, Traditional Chinese or Japanese. Your object names stay as you named them.
 - The add-on runs locally. It needs file access to check textures and save PNGs.
 
-[Release notes](releases/v0.10.0-beta.7.md) · [SHA-256](download/SHA256SUMS.txt) · [Report an issue or build from source](CONTRIBUTING.md) · [Credits](docs/credits.md)
+[Release notes](releases/v0.10.0-beta.8.md) · [SHA-256](download/SHA256SUMS.txt) · [Report an issue or build from source](CONTRIBUTING.md) · [Credits](docs/credits.md)
 
 Moonlit Labs · Code licensed under [GPL-3.0-or-later](LICENSE).

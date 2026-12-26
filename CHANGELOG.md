@@ -1,5 +1,13 @@
 # Release history
 
+## [0.10.0-beta.8](releases/v0.10.0-beta.8.md)
+
+- Skip render-disabled meshes by default, keeping Boolean cutters out of the layout while preserving the cut.
+- Skip meshes with camera visibility disabled, including light cards. You can opt back in from the source scene.
+- Compare the selected aspect ratio with the render dimensions before PNG export. A mismatch needs explicit approval for that export. Recheck the dimensions after file selection.
+
+Return to the original scene and arrange again to apply the visibility filter to an existing project.
+
 ## [0.10.0-beta.7](releases/v0.10.0-beta.7.md)
 
 First entry in this repository. This is a snapshot of the Lite beta.

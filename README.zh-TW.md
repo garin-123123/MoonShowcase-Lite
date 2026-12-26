@@ -4,7 +4,7 @@
 
 用 Blender 把整套模型排成一張展示圖。月展在新場景中排列副本，原場景的物件會留在原位。
 
-**[下載安裝包 · Beta 7](download/MoonShowcase-Lite-v0.10.0-beta.7.zip?raw=true)** · [觀看兩分鐘示範](https://www.youtube.com/watch?v=EmLEuB2Qw_4) · [檔案校驗值](download/SHA256SUMS.txt)
+**[下載安裝包 · Beta 8](download/MoonShowcase-Lite-v0.10.0-beta.8.zip?raw=true)** · [在 itch.io 免費下載](https://moonlitlabs.itch.io/moonshowcase-lite) · [觀看兩分鐘示範](https://www.youtube.com/watch?v=EmLEuB2Qw_4) · [檔案校驗值](download/SHA256SUMS.txt)
 
 [![左側是漢堡的分層零件，右側是排好的九件食物。](docs/images/demo.jpg)](https://www.youtube.com/watch?v=EmLEuB2Qw_4)
 
@@ -21,5 +21,16 @@
 「回到原場景」會保留展示場景。副本可能與原物件共用材質和紋理。若要保留新場景，關閉前請儲存檔案。
 
 100% 解析度下，橫圖為 1500 × 1000，方圖為 1200 × 1200，直圖為 1000 × 1250。每次匯出一張，最多排列 500 件。已在 Windows 的 Blender 5.3.1 以 Cycles 驗證。安裝清單最低版本為 4.5，其他版本與系統仍待驗證。示範模型不包含在安裝包中。
+
+## Beta 8 有哪些變化？
+
+**145 個網格，排成 6 台相機。** 把同一台相機的機身、鏡頭和快門按鈕放進同一個集合，選擇「自動分組」。交換位置時，整台相機就會一起移動。
+
+![在 Blender 中將六台相機分組、排版並匯出](docs/workflow.gif)
+
+- 用圓柱在方塊上挖洞，排版後洞口卻被堵住了？現在只要關閉圓柱的算繪可見性，月展就會保留洞口並略過切割物件。相機看不到的網格燈板也會略過。若要納入這些物件，請回到原場景，勾選「包含算繪或相機不可見的網格」後重新排版。
+- 選了橫圖，相機外掛卻把輸出改成了方圖？月展會列出預期和實際尺寸。若要保留橫圖，請取消匯出，關閉相機的獨立解析度設定，再切換畫幅後切回橫圖。若要保留方圖，可選「僅本次按實際尺寸匯出」。
+
+[查看修正前後的對照圖與更新說明（英文）](releases/v0.10.0-beta.8.md)
 
 [圖文指南（英文）](docs/quick-start.md) · [回報問題](CONTRIBUTING.md) · [授權](LICENSE) · [素材來源](docs/credits.md)

@@ -4,7 +4,7 @@
 
 把一套 Blender 模型排成一张展示图。月展在新场景里排列副本，原场景里的物体留在原位。
 
-**[下载插件安装包 · Beta 7](download/MoonShowcase-Lite-v0.10.0-beta.7.zip?raw=true)** · [观看两分钟演示](https://www.youtube.com/watch?v=EmLEuB2Qw_4) · [校验值](download/SHA256SUMS.txt)
+**[下载插件安装包 · Beta 8](download/MoonShowcase-Lite-v0.10.0-beta.8.zip?raw=true)** · [在 itch.io 免费下载](https://moonlitlabs.itch.io/moonshowcase-lite) · [观看两分钟演示](https://www.youtube.com/watch?v=EmLEuB2Qw_4) · [校验值](download/SHA256SUMS.txt)
 
 [![左侧是汉堡的分层零件，右侧是排好的九件食物。点击观看演示。](docs/images/demo.jpg)](https://www.youtube.com/watch?v=EmLEuB2Qw_4)
 
@@ -19,6 +19,17 @@
 5. 选择冰蓝、白色或透明背景。用「预览光影」看效果，再点「导出 PNG」，选一个可写目录和新文件名。
 
 「回到原场景」会保留展示场景。需要下次接着改，请保存工程。副本可能和原物体共用材质或纹理，直接编辑材质前请留意。
+
+## Beta 8 有哪些变化？
+
+**145 个网格，排成 6 台相机。** 每台相机的机身、镜头和快门按钮各自独立。把同一台的零件放进同一个集合，选「自动分组」，换位置时整台相机就会一起移动。
+
+![在 Blender 中分组、排版并导出六台相机的演示](docs/workflow.gif)
+
+- 用圆柱给方块挖孔，排好后孔却被堵上了？现在关闭圆柱的渲染可见性，月展就会保留孔洞，跳过切割体。对相机不可见的网格灯板也会跳过。想把它们排进图里，在原场景勾选「包含渲染或相机不可见的网格」，重新排版即可。
+- 选了横图，相机插件却把输出改成了方图？月展会显示预期和实际尺寸。想保留横图，请取消导出，关闭相机独立分辨率，再切换画幅后切回横图。想保留方图，可选「仅本次按实际尺寸导出」。
+
+[查看修复对照图和更新说明（英文）](releases/v0.10.0-beta.8.md)
 
 ## 范围
 
